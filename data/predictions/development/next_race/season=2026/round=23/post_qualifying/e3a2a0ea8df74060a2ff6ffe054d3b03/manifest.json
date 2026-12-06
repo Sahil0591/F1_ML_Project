@@ -1,0 +1,655 @@
+{
+  "artifacts": {
+    "championship": {
+      "sha256": "4129b2a565b7d9b6bb1bb3ed535051eacc21e1fbcd2047d00deec14da8ad5218"
+    },
+    "predictions": {
+      "path": "data/predictions/development/next_race/season=2026/round=23/post_qualifying/e3a2a0ea8df74060a2ff6ffe054d3b03/predictions.parquet",
+      "sha256": "8710ce2cc73b3424f1302163b5243f8e6ed74c47e78fc71b0a37748e93fd5e60"
+    },
+    "race_distribution": {
+      "sha256": "f7c84845bb6131bd0c49dfdd49a85e9224aa9e217c9785495d19485f2dc0370b"
+    }
+  },
+  "capture": {
+    "bundle": "data/raw/prospective/season=2026/round=23/post_qualifying/20261206T012208.892842Z",
+    "captured_at": "2026-12-06T01:22:08.892842+00:00",
+    "manifest_sha256": "eab470bde9b03f68a759cadba6c209561e55c042fd0974edf4854e6a944a7ae0"
+  },
+  "championship": {
+    "sha256": "4129b2a565b7d9b6bb1bb3ed535051eacc21e1fbcd2047d00deec14da8ad5218",
+    "simulations": 100000
+  },
+  "created_at": "2026-12-06T01:25:34.546464+00:00",
+  "current_sprint_points": null,
+  "cutoff_kind": "post_qualifying",
+  "dataset": {
+    "contract_dataset_sha256": "86669eff2a82e9a05c7ede30e56015e8df9e34487267a7c6833b969ff815e268",
+    "dnf": "dataset-0167e4f11fe27ba2a10dce7787d66b1b580499ea28c43f0f22a279bad152566a",
+    "dnf_known_labels": 1650,
+    "dnf_manifest_sha256": "0167e4f11fe27ba2a10dce7787d66b1b580499ea28c43f0f22a279bad152566a",
+    "gold": "dataset-19744c402b0b9f0bd4ee14252300eab641824166b3f6448d624f549cf070abb9",
+    "gold_manifest_sha256": "19744c402b0b9f0bd4ee14252300eab641824166b3f6448d624f549cf070abb9",
+    "schedule_sources": {
+      "2022": {
+        "path": "data/raw/historical_schedules/season=2022.json",
+        "payload_sha256": "b4b14e398e971644e3daa0d3247bcf101cd7d6ddeae3ff63ae81add52bb3d678",
+        "retrieved_at_utc": "2026-10-01T19:24:45.524166+00:00"
+      },
+      "2023": {
+        "path": "data/raw/historical_schedules/season=2023.json",
+        "payload_sha256": "65af8f6716095c9cbaa774756835fd7f6ebec3f4505f31ebf2f5d1839e7105a2",
+        "retrieved_at_utc": "2026-10-01T19:24:45.700376+00:00"
+      },
+      "2024": {
+        "path": "data/raw/historical_schedules/season=2024.json",
+        "payload_sha256": "3e000a232534a746ace04f03ee6890feddaf673087d9d54edaa9b5c5fb980a23",
+        "retrieved_at_utc": "2026-10-01T19:24:45.863524+00:00"
+      },
+      "2025": {
+        "path": "data/raw/historical_schedules/season=2025.json",
+        "payload_sha256": "f477df89f86632ac23c178d67247eb50535483dc9c2bb0176c61ddaeb1111293",
+        "retrieved_at_utc": "2026-10-01T19:24:46.040774+00:00"
+      },
+      "2026": {
+        "path": "data/raw/historical_schedules/season=2026.json",
+        "payload_sha256": "c783411354ee7d0e528f10368de0f4db2e21ecdff5ddf5444e5d17b636e6a816",
+        "retrieved_at_utc": "2026-10-01T19:24:46.476757+00:00"
+      }
+    },
+    "scoring_ledger_sha256": "e8f540ce29427ad5308de44b9b805a35bf243c8c105f00c317797de6e16e3447"
+  },
+  "dataset_version": "dataset-19744c402b0b9f0bd4ee14252300eab641824166b3f6448d624f549cf070abb9",
+  "development_quality": "pass",
+  "dnf_dataset_version": "dataset-0167e4f11fe27ba2a10dce7787d66b1b580499ea28c43f0f22a279bad152566a",
+  "evaluation": {
+    "dnf": {
+      "candidates": {
+        "hist": {
+          "brier_score": 0.11164457017716622,
+          "ece": 0.044721578431837265,
+          "labels": 1650,
+          "log_loss": 0.38801020443766077,
+          "mean_within_race_standard_deviation": 0.06333960994564514
+        },
+        "logistic": {
+          "brier_score": 0.11037434938742526,
+          "ece": 0.030075376850442766,
+          "labels": 1650,
+          "log_loss": 0.3979586394177211,
+          "mean_within_race_standard_deviation": 0.049709286949492136
+        },
+        "prior": {
+          "brier_score": 0.11141617366278848,
+          "ece": 0.01924809128237626,
+          "labels": 1650,
+          "log_loss": 0.382331194966013,
+          "mean_within_race_standard_deviation": 1.0092936587501423e-17
+        }
+      },
+      "model": "logistic"
+    },
+    "experimental_model": "xgboost",
+    "formal_gate": {
+      "catboost": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "ensemble_all": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "provisional"
+      },
+      "ensemble_linear": {
+        "finishing_position": "no_selection",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "hist": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "lightgbm": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "logistic_pl": {
+        "finishing_position": "no_selection",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "pl_regression": {
+        "finishing_position": "no_selection",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "ridge_pl": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "provisional"
+      },
+      "selected_pipeline": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "provisional"
+      },
+      "xgboost": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      }
+    },
+    "live_masked_evaluation": "models/experiments/gold/dataset-19744c402b0b9f0bd4ee14252300eab641824166b3f6448d624f549cf070abb9/cutoff_v3/post_qualifying/de08662f298750942a39add56bda889b8fbbb2af26e0b874f2595e942ed3ddc8/evaluation.json",
+    "masked_for_training": [],
+    "mean_objective": {
+      "catboost": 2.9420090876740463,
+      "ensemble_all": 2.7335498866365056,
+      "ensemble_linear": 2.8672978811540335,
+      "hist": 3.012639879729616,
+      "lightgbm": 3.0012970597575905,
+      "logistic_pl": 3.07469919092415,
+      "pl_regression": 3.5788892358887066,
+      "ridge_pl": 2.8690827632661122,
+      "xgboost": 2.889822555678721
+    },
+    "outer_races": 99,
+    "primary": "ensemble_all",
+    "primary_members": [
+      "logistic_pl",
+      "ridge_pl",
+      "pl_regression",
+      "hist",
+      "xgboost",
+      "lightgbm",
+      "catboost"
+    ],
+    "protocol_evaluation": "models/experiments/gold/dataset-19744c402b0b9f0bd4ee14252300eab641824166b3f6448d624f549cf070abb9/cutoff_v3/post_qualifying/de08662f298750942a39add56bda889b8fbbb2af26e0b874f2595e942ed3ddc8/evaluation.json",
+    "protocol_formal_gate": {
+      "catboost": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "ensemble_all": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "provisional"
+      },
+      "ensemble_linear": {
+        "finishing_position": "no_selection",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "hist": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "lightgbm": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "logistic_pl": {
+        "finishing_position": "no_selection",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "pl_regression": {
+        "finishing_position": "no_selection",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      },
+      "ridge_pl": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "provisional"
+      },
+      "selected_pipeline": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "provisional"
+      },
+      "xgboost": {
+        "finishing_position": "provisional",
+        "podium": "no_selection",
+        "winner": "no_selection"
+      }
+    }
+  },
+  "evaluation_protocol": "gold-cutoff-specific-v3",
+  "event": {
+    "circuit_id": "yas_marina",
+    "circuit_name": "Yas Marina Circuit",
+    "event_id": "season=2026/round=23",
+    "first_practice": "2026-12-04T09:30:00+00:00",
+    "qualifying_start": "2026-12-05T14:00:00+00:00",
+    "race_name": "Abu Dhabi Grand Prix",
+    "race_start": "2026-12-06T13:00:00+00:00",
+    "sprint_qualifying_start": null,
+    "sprint_start": null,
+    "sprint_weekend": false
+  },
+  "evidence_tier": {
+    "prediction_snapshot": "Development",
+    "training": "Gold"
+  },
+  "execution": {
+    "device_reasons": [
+      "CPU requested or CPU-only estimator",
+      "hardware report is missing a recent capture time",
+      "linear model"
+    ],
+    "devices": [
+      "cpu"
+    ],
+    "evaluation_devices": [
+      "cpu"
+    ],
+    "libraries": {
+      "catboost": "1.2.10",
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "xgboost": "3.4.1"
+    },
+    "requested_device": "auto"
+  },
+  "feature_contract": "cutoff-contracts-v3",
+  "feature_drivers": {
+    "logistic_pl_standardized_coefficients": [
+      {
+        "coefficient": -2.9845217216590756,
+        "feature": "qualifying_position"
+      },
+      {
+        "coefficient": 1.0799508404143048,
+        "feature": "driver_elo"
+      },
+      {
+        "coefficient": 0.789018436684523,
+        "feature": "recent_finish_mean_10"
+      },
+      {
+        "coefficient": -0.640798711226314,
+        "feature": "driver_qualifying_mean_any_5"
+      },
+      {
+        "coefficient": -0.5796781716020046,
+        "feature": "driver_elo_events"
+      },
+      {
+        "coefficient": -0.5656318277483939,
+        "feature": "constructor_points_before_race"
+      },
+      {
+        "coefficient": -0.525845325585622,
+        "feature": "driver_circuit_finish_mean_missing"
+      },
+      {
+        "coefficient": 0.5247079945883087,
+        "feature": "driver_finish_mean_any_5"
+      },
+      {
+        "coefficient": -0.5150894627019529,
+        "feature": "constructor_dnf_rate_any_10"
+      },
+      {
+        "coefficient": -0.4937816895585085,
+        "feature": "best_lap_gap_to_fastest"
+      }
+    ],
+    "xgboost_importance_share": [
+      {
+        "feature": "qualifying_position",
+        "share": 0.20249823659637411
+      },
+      {
+        "feature": "driver_finish_mean_any_5",
+        "share": 0.15672389051006919
+      },
+      {
+        "feature": "driver_finish_mean_any_10",
+        "share": 0.10094886731491891
+      },
+      {
+        "feature": "driver_points_before_race",
+        "share": 0.07805669493158995
+      },
+      {
+        "feature": "constructor_elo",
+        "share": 0.05702600935411565
+      },
+      {
+        "feature": "driver_qualifying_mean_any_5",
+        "share": 0.029935104615700796
+      },
+      {
+        "feature": "constructor_points_last_10",
+        "share": 0.026524060773737524
+      },
+      {
+        "feature": "session_relative_rank",
+        "share": 0.026374812588073324
+      },
+      {
+        "feature": "constructor_championship_position",
+        "share": 0.022739377720877852
+      },
+      {
+        "feature": "constructor_average_finish_last_3",
+        "share": 0.013338485460100824
+      }
+    ]
+  },
+  "git_commit": "9e812781e15b98f12070d29ed2a561623f18f602",
+  "methodology": "cutoff-specific-v3",
+  "missing_feature_reasons": {
+    "albon": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "alonso": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "antonelli": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "bearman": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "bortoleto": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "bottas": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "colapinto": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "gasly": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "hadjar": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "hamilton": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "hulkenberg": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "lawson": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "leclerc": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "lindblad": {
+      "driver_circuit_finish_mean": "no_audited_observation_before_cutoff",
+      "driver_dnf_rate_any_10": "no_audited_observation_before_cutoff",
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "max_verstappen": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "norris": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "perez": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "piastri": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "rafael_camara": {
+      "driver_circuit_finish_mean": "no_audited_observation_before_cutoff",
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "russell": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "sainz": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    },
+    "stroll": {
+      "sprint_classified": "weekend_source_absent",
+      "sprint_position": "weekend_source_absent",
+      "sprint_qualifying_position": "weekend_source_absent"
+    }
+  },
+  "model_artifact": {
+    "path": "models/development/next_race/e3a2a0ea8df74060a2ff6ffe054d3b03/models.joblib",
+    "sha256": "f7419904048c2fb47e3c7fcf3786ac80318c09bfbf7f16ed9a5949ae23ef5c84"
+  },
+  "model_run_id": "e3a2a0ea8df74060a2ff6ffe054d3b03",
+  "notes": [
+    "practice predictors use FIA practice 3 classification document 32, published by 2026-12-05T11:47:00+00:00"
+  ],
+  "ood": {
+    "circuit": {
+      "circuit_id": "yas_marina",
+      "circuit_name": "Yas Marina Circuit",
+      "training_circuits": 27,
+      "unseen_in_training": false
+    },
+    "distance": {
+      "beyond_99th_percentile": [],
+      "live_percentiles": {
+        "albon": 0.0999519461797213,
+        "alonso": 0.08073041806823643,
+        "antonelli": 0.37818356559346467,
+        "bearman": 0.18644882268140317,
+        "bortoleto": 0.13743392599711676,
+        "bottas": 0.1830850552618933,
+        "colapinto": 0.21768380586256608,
+        "gasly": 0.09514656415185008,
+        "hadjar": 0.06823642479577126,
+        "hamilton": 0.1941374339259971,
+        "hulkenberg": 0.08073041806823643,
+        "lawson": 0.2138395002402691,
+        "leclerc": 0.05382027871215762,
+        "lindblad": 0.06295050456511293,
+        "max_verstappen": 0.11436809226333494,
+        "norris": 0.09034118212397886,
+        "perez": 0.284478616049976,
+        "piastri": 0.18644882268140317,
+        "rafael_camara": 0.5530994714079769,
+        "russell": 0.13983661701105238,
+        "sainz": 0.1941374339259971,
+        "stroll": 0.11004324843825083
+      },
+      "method": "Euclidean distance to the nearest training row after median imputation and standardisation; reference is leave-one-race-out training distances",
+      "reference_99th_percentile": 13.826597999029156
+    },
+    "feature_range_violations": [
+      {
+        "driver_id": "alonso",
+        "feature": "constructor_dnf_rate_any_10",
+        "training_max": 0.55,
+        "training_min": 0.0,
+        "value": 0.6
+      },
+      {
+        "driver_id": "stroll",
+        "feature": "constructor_dnf_rate_any_10",
+        "training_max": 0.55,
+        "training_min": 0.0,
+        "value": 0.6
+      },
+      {
+        "driver_id": "bottas",
+        "feature": "constructor_average_finish_last_10",
+        "training_max": 17.384615384615383,
+        "training_min": 2.7,
+        "value": 17.714285714285715
+      },
+      {
+        "driver_id": "perez",
+        "feature": "constructor_average_finish_last_10",
+        "training_max": 17.384615384615383,
+        "training_min": 2.7,
+        "value": 17.714285714285715
+      },
+      {
+        "driver_id": "max_verstappen",
+        "feature": "driver_elo",
+        "training_max": 219.69553157121777,
+        "training_min": -138.49056816748498,
+        "value": 220.92030426975725
+      },
+      {
+        "driver_id": "bottas",
+        "feature": "constructor_elo",
+        "training_max": 139.62426339557828,
+        "training_min": -118.14696322917666,
+        "value": -122.9274525429978
+      },
+      {
+        "driver_id": "perez",
+        "feature": "constructor_elo",
+        "training_max": 139.62426339557828,
+        "training_min": -118.14696322917666,
+        "value": -122.9274525429978
+      },
+      {
+        "driver_id": "max_verstappen",
+        "feature": "driver_elo_events",
+        "training_max": 94.0,
+        "training_min": 0.0,
+        "value": 95.0
+      }
+    ],
+    "novel_missing_pattern_drivers": [],
+    "reasons": [],
+    "status": "in_distribution"
+  },
+  "prediction_timestamp_utc": "2026-12-06T01:22:08.892842+00:00",
+  "protocol": {
+    "sha256": "c3fc3c0cd48b16c1af6f48cb26e5916953132276d0b158546207383e2686232c",
+    "version": "gold-cutoff-specific-v3"
+  },
+  "qualifying_fallback": null,
+  "race_draws": 65536,
+  "roster_source": "certified_capture",
+  "schedule_source": {
+    "captured_at": "2026-12-06T01:22:04.639450+00:00",
+    "file_sha256": "48231843a823526ece0577aecc8673009102cc0b152d952bb1da08d523457e63",
+    "path": "data/raw/prospective_scheduler/observations/schedule-6b2e7309d7f64de18ba7b4144e9b3a53.json",
+    "payload_sha256": "c783411354ee7d0e528f10368de0f4db2e21ecdff5ddf5444e5d17b636e6a816",
+    "season": 2026,
+    "url": "https://api.jolpi.ca/ergast/f1/2026/"
+  },
+  "seeds": {
+    "championship": 42,
+    "race": 42
+  },
+  "session": "race",
+  "sharpness": {
+    "live": {
+      "effective_win_contenders": 5.819128249157706,
+      "fraction_below_0_1_percent_win": 0.0,
+      "fraction_below_1_percent_podium": 0.6363636363636364,
+      "maximum_win_probability": 0.4145660400390625,
+      "winner_entropy": 1.7611504651563061
+    },
+    "quality": {
+      "metrics": {
+        "effective_win_contenders": {
+          "historical_max": 9.100065648209684,
+          "historical_median": 5.316295516101652,
+          "historical_min": 2.8663997998337742,
+          "historical_percentile": 0.6464646464646465,
+          "live": 5.819128249157706
+        },
+        "fraction_below_0_1_percent_win": {
+          "historical_max": 0.6,
+          "historical_median": 0.0,
+          "historical_min": 0.0,
+          "historical_percentile": 0.7777777777777778,
+          "live": 0.0
+        },
+        "fraction_below_1_percent_podium": {
+          "historical_max": 0.6818181818181818,
+          "historical_median": 0.5,
+          "historical_min": 0.0,
+          "historical_percentile": 0.9696969696969697,
+          "live": 0.6363636363636364
+        },
+        "maximum_win_probability": {
+          "historical_max": 0.7692829241071429,
+          "historical_median": 0.4058942522321428,
+          "historical_min": 0.21393694196428573,
+          "historical_percentile": 0.5353535353535354,
+          "live": 0.4145660400390625
+        },
+        "winner_entropy": {
+          "historical_max": 2.2082816275857593,
+          "historical_median": 1.6707767292422886,
+          "historical_min": 1.053056817176681,
+          "historical_percentile": 0.6464646464646465,
+          "live": 1.7611504651563061
+        }
+      },
+      "notes": [],
+      "status": "pass"
+    }
+  },
+  "sprint": null,
+  "validated_forecast": false,
+  "validation_checks": {
+    "championship_uses_only_development_race_samples": true,
+    "outputs_labelled_development_only": true,
+    "race_probabilities_coherent": true,
+    "snapshot_has_no_post_cutoff_data": true,
+    "training_labels_known_at_cutoff": true,
+    "training_uses_immutable_dataset_manifests": true
+  },
+  "validation_status": "development_only",
+  "warning": "DEVELOPMENT ONLY. Winner and podium models have not passed the frozen Gold selection gates, and nothing here has prospective confirmation. These are not validated race or championship forecasts."
+}
